@@ -29,7 +29,7 @@ spec:
     spec:
       containers:
         - name: opensearch
-          image: opensearchproject/opensearch:2.11.1@sha256:cbca8e35fb333af938289ac0f370abdcbde46dbe7629acc1af0cd4219da85b62
+          image: opensearchproject/opensearch:2.19.9@sha256:a18d1ba5245830372a50c159074e35caefbd9bf8300a3183815a5b6bae181b43
           env:
             - name: discovery.type
               value: single-node
